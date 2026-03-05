@@ -1,0 +1,32 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env/
+
+# ML / Model files
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.joblib
+results/
+checkpoint-*/
+
+# Tokenizers & training artifacts
+tokenizer.json
+training_args.bin
+trainer_state.json
+
+# Pip / temp junk
+~ip/
+*.exe
+
+# OS
+.DS_Store
+Thumbs.db
